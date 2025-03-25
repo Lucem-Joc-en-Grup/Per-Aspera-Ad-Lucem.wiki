@@ -30,5 +30,3 @@ Every character animation is tied to its' state inside of the character class th
 To put all the pieces together I used IbisPaint (to draw and edit the backrounds/items/characters) and Tiled (to build the levels, add the obstacles and gear, and define collisions in appropiate areas).
 
 Finally, I added the pause screen to the game, accesed by [ESC], so that the player can save current game and return to it later. The system only saves the last game with all the neccesary information: level (1 to 3), lives (1 to 10), dead bears (0 to 21) and gear collected (0 to 22).
-
-Natalya Golembyovska
